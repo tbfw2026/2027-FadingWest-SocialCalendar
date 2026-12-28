@@ -24,7 +24,8 @@
       ],
       "notes": [
         "Add a poll sticker in the open space under the photo tiles with the same four options: Factory tours, Homeowner stories, Design ideas, How buying works.",
-        "Share the results in a Story later in the week, and use them in 2027 content planning."
+        "Share the results in a Story later in the week, and use them in 2027 content planning.",
+        "The Design ideas tile is a rendering (DHHL brochure assets, open-living-dining.jpg), not a photo of a finished home."
       ],
       "variants": [
         {
@@ -33,11 +34,11 @@
           "size": "1080 × 1920",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_StoryPoll_1080x1920_Story_r5.png",
-              "bytes": 1408583,
+              "file": "media/2027-01/2027_01_Social_StoryPoll_1080x1920_Story_r6.png",
+              "bytes": 1411881,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r5.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r5_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r6.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r6_t.jpg",
               "aspect": "1080/1920",
               "alt": "Story: What should we show you in 2027? Four photo tiles: Factory tours, Homeowner stories, Design ideas, How buying works, with space for a poll sticker"
             }
@@ -45,7 +46,7 @@
         }
       ],
       "updated": "2026-12-28",
-      "change": "Design ideas tile now shows a finished kitchen and dining room."
+      "change": "Design ideas tile now uses a DHHL Hawaii interior rendering."
     },
     {
       "id": "factory-built-explained",
