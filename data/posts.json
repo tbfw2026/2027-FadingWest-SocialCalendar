@@ -33,17 +33,19 @@
           "size": "1080 × 1920",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_StoryPoll_1080x1920_Story_r4.png",
-              "bytes": 1398515,
+              "file": "media/2027-01/2027_01_Social_StoryPoll_1080x1920_Story_r5.png",
+              "bytes": 1408583,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r4.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r4_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r5.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r5_t.jpg",
               "aspect": "1080/1920",
               "alt": "Story: What should we show you in 2027? Four photo tiles: Factory tours, Homeowner stories, Design ideas, How buying works, with space for a poll sticker"
             }
           ]
         }
-      ]
+      ],
+      "updated": "2026-12-28",
+      "change": "Design ideas tile now shows a finished kitchen and dining room."
     },
     {
       "id": "factory-built-explained",
