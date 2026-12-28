@@ -23,7 +23,7 @@
         "story"
       ],
       "notes": [
-        "Add a poll sticker in the open space below the headline with four options: Factory tours, Homeowner stories, Design ideas, How buying works.",
+        "Add a poll sticker in the open space under the photo tiles with the same four options: Factory tours, Homeowner stories, Design ideas, How buying works.",
         "Share the results in a Story later in the week, and use them in 2027 content planning."
       ],
       "variants": [
@@ -33,13 +33,13 @@
           "size": "1080 × 1920",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_StoryPoll_1080x1920_Story_r2.png",
-              "bytes": 2607531,
+              "file": "media/2027-01/2027_01_Social_StoryPoll_1080x1920_Story_r3.png",
+              "bytes": 1383364,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r2.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r2_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r3.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_r3_t.jpg",
               "aspect": "1080/1920",
-              "alt": "Story: What should we show you in 2027? over our Buena Vista headquarters, with space for a poll sticker"
+              "alt": "Story: What should we show you in 2027? Four photo tiles: Factory tours, Homeowner stories, Design ideas, How buying works, with space for a poll sticker"
             }
           ]
         }
@@ -114,13 +114,13 @@
               "alt": "Slide 4: About half the time, over a module being craned into place"
             },
             {
-              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_05.png",
-              "bytes": 1768294,
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_05_r2.png",
+              "bytes": 2496959,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_05.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_05_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_05_r2.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_05_r2_t.jpg",
               "aspect": "1080/1350",
-              "alt": "Slide 5: Ask us in the comments, over townhomes at The Farm"
+              "alt": "Slide 5: Ask us in the comments, over a street of porches at The Farm"
             }
           ]
         },
@@ -130,11 +130,11 @@
           "size": "1080 × 1350",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook_r2.png",
-              "bytes": 1759715,
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook_r3.png",
+              "bytes": 1759326,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook_r2.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook_r2_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook_r3.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook_r3_t.jpg",
               "aspect": "1080/1350",
               "alt": "Factory-built, explained: built indoors, built to last, ready in about half the time, over modules staged under the mountains"
             }
@@ -187,11 +187,11 @@
           "size": "1080 × 1350",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_WinterAtTheFarm_1080x1350.png",
-              "bytes": 1932661,
+              "file": "media/2027-01/2027_01_Social_WinterAtTheFarm_1080x1350_r2.png",
+              "bytes": 1743580,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1080x1350.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1080x1350_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1080x1350_r2.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1080x1350_r2_t.jpg",
               "aspect": "1080/1350",
               "alt": "Home in the mountains: The Farm in Buena Vista under fresh snow"
             }
@@ -203,11 +203,11 @@
           "size": "1200 × 627",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn.png",
-              "bytes": 1023444,
+              "file": "media/2027-01/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn_r2.png",
+              "bytes": 1069112,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn_r2.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn_r2_t.jpg",
               "aspect": "1200/627",
               "alt": "Home in the mountains: The Farm in Buena Vista under fresh snow"
             }
