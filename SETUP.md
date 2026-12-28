@@ -41,6 +41,6 @@ Send the team the `pages.dev` link. Anyone with a `@fadingwest.com` email can op
 ## Feedback in Teams
 
 Each post's **Feedback in Teams** button copies the post's link and opens the channel set in
-`data/posts.json` (`feedback.url`), currently Marketing › General. Reviewers need to be members of
-that team. A dedicated **Social Review** channel keeps feedback in one place: create it in Teams,
-copy its link (… › Get link to channel) and swap it into `feedback.url`.
+`data/posts.json` (`feedback.url`), currently Marketing › 2027 social content. Reviewers need to be members of
+that team. To use a different channel, copy its link in Teams
+(… › Get link to channel) and swap it into `feedback.url`.

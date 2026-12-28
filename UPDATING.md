@@ -90,7 +90,7 @@ Facebook its own `fbimage`.
 `feedback` in `posts.json` sets where **Feedback in Teams** goes:
 
 ```json
-"feedback": { "label": "Marketing › General in Teams", "url": "https://teams.cloud.microsoft/l/channel/…" }
+"feedback": { "label": "Marketing › 2027 social content in Teams", "url": "https://teams.cloud.microsoft/l/channel/…" }
 ```
 
 The button copies the post's title, date and link, then opens that channel so the reviewer can paste
