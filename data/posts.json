@@ -10,5 +10,92 @@
     "label": "Marketing › General in Teams",
     "url": "https://teams.cloud.microsoft/l/channel/19%3A-dV9HK3tYFdnxFZhVRUA54oFs-uiv8J3_fAsVadO5eE1%40thread.tacv2/Marketing?groupId=f54af030-a896-4f97-9c50-d8a8bd59ef09&tenantId=b30938ca-96fe-480e-a05f-0c646db881c7"
   },
-  "posts": []
+  "posts": [
+    {
+      "id": "example-snow-outside",
+      "date": "2027-01-04",
+      "time": "10:00 a.m.",
+      "title": "Example: Snow Outside, Building Inside",
+      "type": "Carousel",
+      "campaign": "Example",
+      "status": "Needs Review",
+      "platforms": [
+        "ig",
+        "fb",
+        "li",
+        "story"
+      ],
+      "captions": {
+        "ig": "Winter in the mountains doesn't stop our line.\n\nLast December, we set new townhomes in Silverton with snow on the ground. Like every Fading West home, they were built under one roof at our factory in Buena Vista, in a controlled environment, so snow and cold didn't hold up framing or finishes, and the weather stayed out of the build.\n\nIt's a big part of how factory-built homes can be delivered in about half the time of traditional construction, all year long.\n\nSwipe for a look outside and in.\n\n#ModularConstruction #FactoryBuilt #SilvertonCO #BuenaVistaCO #FadingWest #WeBuildCommunity",
+        "fb": "Winter in the mountains doesn't stop our line.\n\nLast December, we set new townhomes in Silverton with snow on the ground. Like every Fading West home, they were built under one roof at our factory in Buena Vista, in a controlled environment, so snow and cold didn't hold up framing or finishes, and the weather stayed out of the build.\n\nIt's a big part of how factory-built homes can be delivered in about half the time of traditional construction, all year long.\n\n#ModularConstruction #FactoryBuilt #SilvertonCO #BuenaVistaCO #FadingWest #WeBuildCommunity",
+        "li": "Winter in the mountains doesn't stop our line.\n\nLast December, we set new townhomes in Silverton with snow on the ground. Like every Fading West home, they were built under one roof at our factory in Buena Vista, in a controlled environment, so snow and cold didn't hold up framing or finishes, and the weather stayed out of the build.\n\nIt's a big part of how factory-built homes can be delivered in about half the time of traditional construction, all year long.\n\n#ModularConstruction #FactoryBuilt #SilvertonCO #BuenaVistaCO #FadingWest #WeBuildCommunity"
+      },
+      "notes": [
+        "Example post to show how the calendar works. It reuses the Dec. 28 Snow Outside post and will be removed before real 2027 posts go in.",
+        "Facebook gets its own single image, because Facebook shows multi-photo posts as a cropped grid.",
+        "Instagram Story: share the post to Stories."
+      ],
+      "updated": "2026-12-28",
+      "change": "Example post added",
+      "variants": [
+        {
+          "kind": "igcarousel",
+          "label": "Instagram carousel",
+          "size": "1080 × 1350",
+          "files": [
+            {
+              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1080x1350_01.png",
+              "bytes": 2314835,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_01.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_01_t.jpg",
+              "aspect": "1080/1350",
+              "alt": "Snow Outside, slide 1: townhomes set in the snow in Silverton"
+            },
+            {
+              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1080x1350_02.png",
+              "bytes": 1989252,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_02.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_02_t.jpg",
+              "aspect": "1080/1350",
+              "alt": "Snow Outside, slide 2: our factory floor in Buena Vista"
+            }
+          ]
+        },
+        {
+          "kind": "fbimage",
+          "label": "Facebook",
+          "size": "1080 × 1350",
+          "files": [
+            {
+              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1080x1350_Facebook.png",
+              "bytes": 2186682,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_Facebook.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_Facebook_t.jpg",
+              "aspect": "1080/1350",
+              "alt": "Snow Outside, Facebook image"
+            }
+          ]
+        },
+        {
+          "kind": "liimage",
+          "label": "LinkedIn",
+          "size": "1200 × 627",
+          "files": [
+            {
+              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1200x627_LinkedIn.png",
+              "bytes": 1175478,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1200x627_LinkedIn.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1200x627_LinkedIn_t.jpg",
+              "aspect": "1200/627",
+              "alt": "Snow Outside, LinkedIn image"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
