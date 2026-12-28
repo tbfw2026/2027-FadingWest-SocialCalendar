@@ -12,12 +12,46 @@
   },
   "posts": [
     {
-      "id": "example-snow-outside",
+      "id": "story-poll-2027",
       "date": "2027-01-04",
+      "time": "11:00 a.m.",
+      "title": "Story: What Should We Show You in 2027?",
+      "type": "Story",
+      "campaign": "Engagement",
+      "status": "Needs Review",
+      "platforms": [
+        "story"
+      ],
+      "notes": [
+        "Add a poll sticker in the open space below the headline with four options: Factory tours, Homeowner stories, Design ideas, How buying works.",
+        "Share the results in a Story later in the week, and use them in 2027 content planning."
+      ],
+      "variants": [
+        {
+          "kind": "story",
+          "label": "Story",
+          "size": "1080 × 1920",
+          "files": [
+            {
+              "file": "media/2027-01/2027_01_Social_StoryPoll_1080x1920_Story.png",
+              "bytes": 1664485,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_StoryPoll_1080x1920_Story_t.jpg",
+              "aspect": "1080/1920",
+              "alt": "Story: What should we show you in 2027? Space for a poll sticker"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "factory-built-explained",
+      "date": "2027-01-06",
       "time": "10:00 a.m.",
-      "title": "Example: Snow Outside, Building Inside",
+      "title": "Factory-Built, Explained",
       "type": "Carousel",
-      "campaign": "Example",
+      "campaign": "Modular 101",
       "status": "Needs Review",
       "platforms": [
         "ig",
@@ -26,17 +60,17 @@
         "story"
       ],
       "captions": {
-        "ig": "Winter in the mountains doesn't stop our line.\n\nLast December, we set new townhomes in Silverton with snow on the ground. Like every Fading West home, they were built under one roof at our factory in Buena Vista, in a controlled environment, so snow and cold didn't hold up framing or finishes, and the weather stayed out of the build.\n\nIt's a big part of how factory-built homes can be delivered in about half the time of traditional construction, all year long.\n\nSwipe for a look outside and in.\n\n#ModularConstruction #FactoryBuilt #SilvertonCO #BuenaVistaCO #FadingWest #WeBuildCommunity",
-        "fb": "Winter in the mountains doesn't stop our line.\n\nLast December, we set new townhomes in Silverton with snow on the ground. Like every Fading West home, they were built under one roof at our factory in Buena Vista, in a controlled environment, so snow and cold didn't hold up framing or finishes, and the weather stayed out of the build.\n\nIt's a big part of how factory-built homes can be delivered in about half the time of traditional construction, all year long.\n\n#ModularConstruction #FactoryBuilt #SilvertonCO #BuenaVistaCO #FadingWest #WeBuildCommunity",
-        "li": "Winter in the mountains doesn't stop our line.\n\nLast December, we set new townhomes in Silverton with snow on the ground. Like every Fading West home, they were built under one roof at our factory in Buena Vista, in a controlled environment, so snow and cold didn't hold up framing or finishes, and the weather stayed out of the build.\n\nIt's a big part of how factory-built homes can be delivered in about half the time of traditional construction, all year long.\n\n#ModularConstruction #FactoryBuilt #SilvertonCO #BuenaVistaCO #FadingWest #WeBuildCommunity"
+        "ig": "What does \"factory-built\" actually mean? Here's how a Fading West home comes together.\n\nBuilt indoors: every home is framed, wired and finished inside our Buena Vista factory, so snow and cold don't stop the work.\n\nNot a mobile home: our modular homes are built to the same building codes as site-built homes and set on permanent foundations.\n\nAbout half the time: the site is prepped while the home is built, then the modules are craned into place.\n\nGot a question about factory-built homes? Drop it in the comments and we'll answer.\n\nSwipe for the basics.\n\n#ModularConstruction #FactoryBuilt #Modular101 #BuenaVistaCO #FadingWest #WeBuildCommunity",
+        "fb": "What does \"factory-built\" actually mean? Here's how a Fading West home comes together.\n\nBuilt indoors: every home is framed, wired and finished inside our Buena Vista factory, so snow and cold don't stop the work.\n\nNot a mobile home: our modular homes are built to the same building codes as site-built homes and set on permanent foundations.\n\nAbout half the time: the site is prepped while the home is built, then the modules are craned into place.\n\nGot a question about factory-built homes? Drop it in the comments and we'll answer.\n\n#ModularConstruction #FactoryBuilt #Modular101 #BuenaVistaCO #FadingWest #WeBuildCommunity",
+        "li": "What does \"factory-built\" actually mean? Here's how a Fading West home comes together.\n\nBuilt indoors: every home is framed, wired and finished inside our Buena Vista factory, so snow and cold don't stop the work.\n\nNot a mobile home: our modular homes are built to the same building codes as site-built homes and set on permanent foundations.\n\nAbout half the time: the site is prepped while the home is built, then the modules are craned into place.\n\nGot a question about factory-built homes? Drop it in the comments and we'll answer.\n\n#ModularConstruction #FactoryBuilt #Modular101 #BuenaVistaCO #FadingWest #WeBuildCommunity"
       },
       "notes": [
-        "Example post to show how the calendar works. It reuses the Dec. 28 Snow Outside post and will be removed before real 2027 posts go in.",
+        "Confirm the slide 3 wording with Ops: built to the same building codes as site-built homes and set on permanent foundations. \"About half the time\" matches the Dec. 28 Snow Outside post.",
         "Facebook gets its own single image, because Facebook shows multi-photo posts as a cropped grid.",
+        "Photos: factory floor and aerial, The Farm (2026 image assets > The Farm) and a Silverton set day (2026 image assets > Anvil Townhomes > Anvil Set).",
+        "Could start a recurring Modular 101 series.",
         "Instagram Story: share the post to Stories."
       ],
-      "updated": "2026-12-28",
-      "change": "Example post added",
       "variants": [
         {
           "kind": "igcarousel",
@@ -44,22 +78,49 @@
           "size": "1080 × 1350",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1080x1350_01.png",
-              "bytes": 2314835,
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_01.png",
+              "bytes": 2259418,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_01.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_01_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_01.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_01_t.jpg",
               "aspect": "1080/1350",
-              "alt": "Snow Outside, slide 1: townhomes set in the snow in Silverton"
+              "alt": "Slide 1: Factory-built, explained, over our factory floor"
             },
             {
-              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1080x1350_02.png",
-              "bytes": 1989252,
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_02.png",
+              "bytes": 1579180,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_02.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_02_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_02.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_02_t.jpg",
               "aspect": "1080/1350",
-              "alt": "Snow Outside, slide 2: our factory floor in Buena Vista"
+              "alt": "Slide 2: Built indoors, over an aerial of our Buena Vista factory"
+            },
+            {
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_03.png",
+              "bytes": 2136357,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_03.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_03_t.jpg",
+              "aspect": "1080/1350",
+              "alt": "Slide 3: Not a mobile home, over homes at The Farm"
+            },
+            {
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_04.png",
+              "bytes": 1690567,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_04.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_04_t.jpg",
+              "aspect": "1080/1350",
+              "alt": "Slide 4: About half the time, over a module being craned into place"
+            },
+            {
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_05.png",
+              "bytes": 1768294,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_05.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_05_t.jpg",
+              "aspect": "1080/1350",
+              "alt": "Slide 5: Ask us in the comments, over townhomes at The Farm"
             }
           ]
         },
@@ -69,13 +130,13 @@
           "size": "1080 × 1350",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1080x1350_Facebook.png",
-              "bytes": 2186682,
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook.png",
+              "bytes": 1998242,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_Facebook.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1080x1350_Facebook_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1080x1350_Facebook_t.jpg",
               "aspect": "1080/1350",
-              "alt": "Snow Outside, Facebook image"
+              "alt": "Factory-built, explained: built indoors, not a mobile home, about half the time"
             }
           ]
         },
@@ -85,13 +146,70 @@
           "size": "1200 × 627",
           "files": [
             {
-              "file": "media/2027-01/2027_01_Social_Example_SnowOutside_1200x627_LinkedIn.png",
-              "bytes": 1175478,
+              "file": "media/2027-01/2027_01_Social_FactoryBuiltExplained_1200x627_LinkedIn.png",
+              "bytes": 1157537,
               "type": "PNG",
-              "preview": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1200x627_LinkedIn.jpg",
-              "thumb": "media/2027-01/pv/2027_01_Social_Example_SnowOutside_1200x627_LinkedIn_t.jpg",
+              "preview": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1200x627_LinkedIn.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_FactoryBuiltExplained_1200x627_LinkedIn_t.jpg",
               "aspect": "1200/627",
-              "alt": "Snow Outside, LinkedIn image"
+              "alt": "Factory-built, explained, over our factory floor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter-at-the-farm",
+      "date": "2027-01-08",
+      "time": "10:00 a.m.",
+      "title": "Winter at The Farm",
+      "type": "Single image",
+      "campaign": "Community",
+      "status": "Needs Review",
+      "platforms": [
+        "ig",
+        "fb",
+        "li",
+        "story"
+      ],
+      "captions": {
+        "ig": "Fresh snow on the peaks and on the porches at The Farm.\n\nThis is winter in Buena Vista, and for the neighbors who live here, it looks like home.\n\n#BuenaVistaCO #MountainLiving #FadingWest #WeBuildCommunity"
+      },
+      "notes": [
+        "Photo: the farm - winter.jpg (2026 image assets > The Farm).",
+        "If the new For Sale page is live by then, add a line pointing to it.",
+        "Instagram Story: share the post to Stories."
+      ],
+      "variants": [
+        {
+          "kind": "igfb",
+          "label": "Instagram and Facebook",
+          "size": "1080 × 1350",
+          "files": [
+            {
+              "file": "media/2027-01/2027_01_Social_WinterAtTheFarm_1080x1350.png",
+              "bytes": 1932661,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1080x1350.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1080x1350_t.jpg",
+              "aspect": "1080/1350",
+              "alt": "Home in the mountains: The Farm in Buena Vista under fresh snow"
+            }
+          ]
+        },
+        {
+          "kind": "liimage",
+          "label": "LinkedIn",
+          "size": "1200 × 627",
+          "files": [
+            {
+              "file": "media/2027-01/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn.png",
+              "bytes": 1023444,
+              "type": "PNG",
+              "preview": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn.jpg",
+              "thumb": "media/2027-01/pv/2027_01_Social_WinterAtTheFarm_1200x627_LinkedIn_t.jpg",
+              "aspect": "1200/627",
+              "alt": "Home in the mountains: The Farm in Buena Vista under fresh snow"
             }
           ]
         }
